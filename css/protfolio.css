@@ -1,0 +1,503 @@
+@font-face {
+    font-family: 'Kopitem';
+    src: url('../fonts/KopitemRegular.woff2') format('woff2'),
+        url('../fonts/KopitemRegular.woff') format('woff');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+        }
+.anitha {
+    font-family: 'Kopitem';
+    font-size: 40px;
+    font-weight: normal;
+    font-style: normal;
+    color:#FFF;
+    text-decoration: none;
+}
+
+.navbar-toggler,.navbar-toggler:focus{
+    border: 1px solid #FFF;
+    
+}
+.navbar a{
+    color: #FFF;
+}
+.navbar a:active,.navbar a:hover{
+    background-color: #FFF; 
+    color:#1b1b1b ; 
+    border-radius:5px ;
+}
+
+body{
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+}
+.welcome>h5{
+    margin-top: 40px;
+}
+main{
+    background-color: #E8EFF0;
+}
+.card-body>div{
+    display: block;
+    width: 50%;
+    margin: auto;
+}
+.card-body>div >i{
+    display: block;
+    float: left;
+    color: #005B96;
+}
+
+.header{
+       
+        margin: 0 auto;   
+        font-size: .8em;
+    }
+    .home{
+       
+        margin: 0 auto;   
+        font-size: .8em;
+    }
+    .hi{
+        font-size: 1.2em;
+        line-height: 2em;
+    }
+
+    .home h5{
+        margin-top: 3.1em;
+        font-style: italic;
+    }
+    .myphoto img{
+        width: auto;
+        margin-left: 54px;
+        
+    }
+    .tagline{
+        width: auto;
+        display: block;
+        font-family: 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        
+        font-weight: 400;
+        color: rgb(66, 66, 66);
+        margin: 0 0 10px;
+        line-height: 25px;
+    }
+    .intro{
+        padding: 25px 0 10px;
+        text-align: justify;
+    }
+    .btn.resume{
+        border-color: #F29F29;
+        margin: 0  15px ;
+        font-size: 14px;
+        color:#FFF;
+        background-color: #F29F29;
+
+    }
+    .btn.resume:hover{
+        color: #212529;
+    
+    }
+    .intro .container h4{
+        text-align: center;
+        font-size: 1.2rem;
+        color:#212529;
+        margin-top: .5em;
+    }
+    .intro .container .row{
+        float: left;
+        text-align: left;
+        height: 28px;
+    }
+    .intro .container .row i{
+        color:#F29F29;
+        font-size:1.8em;
+        margin-top: 0.2em;
+        display: block;
+    }
+    
+    
+    
+    .card{
+        margin: 0 15px 0 0;
+        border: 1px solid #b5b5b5;
+
+    }
+    .card-body h5{
+        margin-top: 0;
+        text-align: center;
+        font-style: normal;
+    }
+   
+    .card-deck{
+        width: 100%;
+    }
+    #aboutme{
+        width: 70%;
+        margin: 0 auto;
+        line-height: 2em;
+    }
+    .about{
+        width: 95%;
+        margin: auto;
+        text-align: justify;
+    }
+    .about_img{
+        width:100%;
+        float: left;    
+        padding: 10px;
+    }
+    .micro_python{
+        width: 24%;
+        float: left;
+        padding: 5px;
+    }
+    .micro_python span{
+        font-size: 0.7em;
+        font-weight:400;
+        width: 100%;
+        display: block;
+        text-align: left;
+        color: #202020;
+        text-transform: uppercase;
+    }
+    .micro_python h1{
+        display: block;
+        height: auto;
+        color: #898989;
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    .download{
+        width: 100%;
+        float: left;
+        margin-top: 2rem;
+    }
+    .download span{
+        font-size: 0.9em;
+        font-style: italic;
+        line-height: 1.5em;
+        text-align: left;
+    }
+    .download a{
+        font-size: 0.8em;
+        margin-top: 1rem;
+    }
+.highlights{
+    position: relative;
+}
+.highlights-item{
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: left;
+    position: relative;
+    border-left: 1px solid #F29F29;
+    margin-left: 20px;
+}
+.highlights-item::after{
+
+         content: "";
+        width: 8px;
+        height: 8px;
+        background: #F29F29;
+        border-radius: 50%;
+        position: absolute;
+        left: -4px;
+        top: 29px;
+}
+.highlights-item>i{
+    font-size: 1.3rem;
+    display: inline;
+    margin-left: 16px;
+
+}   
+.highlights-item>p{
+    display: inline;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-left: 10px;
+    
+}
+#skills{
+        width: 100%;
+        background-color: #F29F29;
+        color: #FFFFFF;
+         margin: auto;
+          padding: 15px;
+    }
+    .experience .d-flex i{
+        font-size: 1.5rem !important;
+
+    }
+    .experience h3.mb-0{
+       
+        font-size: 1.5rem;     
+    }
+    .experience h4{
+       
+        font-size: 1.2rem;     
+    }
+   
+    .timeline{
+        border-left:2px #1d1d1d solid
+ ;
+        position: relative;
+        padding-left: 10px;
+        margin-left: 14px;
+     }
+     .timeline-item {
+      padding-bottom: 12px;
+      position: relative;
+    }
+
+     .timeline-item::before{
+        content: "";
+        width: 8px;
+        height: 8px;
+        background: #222222;
+        border-radius: 50%;
+        position: absolute;
+        left: -15px;
+        top: 8px;
+     }
+     
+     .timeline-item h4{
+        margin: 0;
+        font-size: 0.9rem;
+        text-transform: capitalize;
+     }
+     .timeline-item p{
+        font-size: 0.8rem;
+        margin-bottom: 0px;
+  
+    
+     }
+    
+     .experience .timeline{
+        margin-left: 9px;
+     }
+     #skills{
+        background-color: #F29F29;
+        padding: 15px;;
+     }
+     .skills{
+        
+        float: left;
+
+     }
+     .skills .progress{
+        background-color:#4A4A4A ;
+     }
+     .skills h4{
+        font-size: .8rem;
+     }
+     .progress-bar-skill{
+        background-color: #005b96;
+     }
+      footer{
+        background-color: #F29F29;
+        height: auto;
+        padding:25px 0;
+        border-top: 1px solid #d17c06; 
+        box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    footer .container{
+        width:30%;
+        margin: auto;
+        font-size: 0.7em;
+        text-align: center;
+        color: #3d3d3d;
+        font-size: 11px;
+    }
+    footer .container a{
+        color: #3d3d3d;
+    }
+    footer .container a:hover{
+        color:#FFF;
+    }
+    footer .container .row{
+        width: 40%;
+        margin: 0 auto;
+        height: 20px;
+    }
+    #works > div > div > a > img{
+        box-shadow: 0 0 10px 5px rgba(82, 82, 82, 0.4);
+    }
+    #contact h3,#aboutme h3{
+        text-align: center;
+        /* text-decoration: underline;
+        text-decoration-color: #F29F29;
+        position: relative; */
+    }
+    #contact h3::after,#aboutme h3::after{
+        content: '';
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        position: absolute;
+        background-color: #F29F29;
+        top: 10px;
+        left: 10px;
+    }
+    .form-control-line{
+        border: none;
+        border-radius: 0;
+        border-bottom: 1px solid rgb(205, 205, 206);
+        box-shadow: none;
+    }
+    .form-control-line:focus{
+        border-bottom: 1px solid #F29F29;
+        box-shadow: none;
+    }
+    .contact-icon{
+        background-color: #F29F29; 
+        width: 50px; 
+        height: 50px; 
+        border-radius: 50%; 
+        display: inline;
+        font-size: 1.5rem;
+        text-align: center; 
+        color: #FFF;
+    }
+    .contact-item p,.contact-item a{
+        width: 200px;
+        font-size: 1rem;
+        font-weight: 500;
+        color: #212529;
+        display: inline;
+        text-decoration: none;
+    }
+    form{
+        border: 1px solid #c7d1d3 ;
+        background-color: #E8EFF0;
+        border-radius: 5px;
+        padding: 1rem;
+    }
+    #scroll_top{
+        display: none; /* Hide the button by default */
+        position: fixed; /* Fix its position on the screen */
+        box-shadow: 2px solid #202020;
+        font-size: 1rem;
+        z-index: 99;
+        background-color: #F29F29;
+        border: none;
+        bottom: 5%;
+    }
+    #scroll_top>i{
+        color: #FFF;
+       
+    }
+    
+@media (max-width: 900px) {
+    .welcome{
+        margin: 42px 25px 0;
+    }
+    .resume{
+        width: auto;
+    }
+    .resume span{
+        font-size: 1.2rem;
+    }
+    .resume>a{
+        font-size: 1rem;
+        margin: auto;
+        display: block;
+    }
+    .about_img{
+        width: 100%;
+    }
+    .about_clear {
+    width: 100%;
+    text-align: center;
+    display: block;
+    }
+    .download>span{
+        width: 100%;
+        font-size: 1rem;
+    }
+    .download>a{
+        display: block;
+    }
+    .micro_python{
+        width: 25%;
+        text-align: center;
+    }
+    .micro_python>span{
+        text-align: center;
+        font-size: 1em;
+    }
+    .micro_python>h1{
+        font-size: 3rem;
+    }
+    .welcome>h5{
+    margin-top: 25px;
+    }
+    
+    
+}
+@media (max-width: 600px) {
+    .myphoto{
+        width: 100%;
+        align-items: center;
+    }
+    .myphoto img{
+       display: block;     
+        margin-left: auto;   
+        margin-right: auto;
+        max-width: 100%;    
+        width: auto;        
+        height: auto; 
+        
+     }
+     .home h5{
+        margin-top: 1em;
+     }
+     .myphoto{
+        text-align: center;
+        margin-bottom: 1.5em;
+     }
+     .home{
+        font-size:15px;
+     }
+     .home .d-flex{
+        width: 90%;
+        margin:1em auto;
+     }
+     footer .container{
+        width: 100% ;
+        display: block;
+     }
+      div.col-md-3.highlights{
+        width: 26%;
+     }
+     .highlights{
+        width: 70%;
+        height: 175px;
+        margin: 2em auto;
+     }
+     .highlights h6{
+        margin: 9px 2px;
+     }
+     .highlights .row .row{
+        margin-bottom: 10px;
+     }
+     footer .container .row{
+        width: 20%;
+     }
+     #aboutme{
+        width: 100%;
+     }
+     .micro_python>span{
+        font-size: 0.8rem;
+     }
+     .micro_python>h1{
+        font-size: 2rem;
+     }
+     .welcome>h5{
+    margin-top: 0px;
+    }
+     
+    }
